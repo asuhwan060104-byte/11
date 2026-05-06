@@ -1,0 +1,12 @@
+{
+  "name": "심장지기 (HeartKeeper)",
+  "description": "협심증 환자를 위한 증상 관리 및 응급 대응 가이드 앱",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Symptom Tracking",
+    "Emergency Support",
+    "Medication Management"
+  ]
+}
